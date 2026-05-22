@@ -1,0 +1,33 @@
+CREATE DATABASE RestoranDB;
+GO
+
+USE RestoranDB;
+GO
+
+
+CREATE TABLE Personeller(
+
+ID INT PRIMARY KEY IDENTITY(1,1),
+
+Ad NVARCHAR(100),
+
+Gorev NVARCHAR(100),
+
+Kullanici NVARCHAR(100),
+
+Sifre NVARCHAR(100)
+
+);
+
+
+CREATE TABLE Rezervasyonlar(
+
+ID INT PRIMARY KEY IDENTITY(1,1),
+
+MusteriAdi NVARCHAR(100),
+
+MasaNo INT,
+
+Tarih DATE
+
+);
